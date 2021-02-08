@@ -4,7 +4,10 @@
 - **Instance**: 12vCPU 32GB RAM (n1-custom-12-32768)
 - **GPU**: NVIDIA Tesla T4 Virtual Workstation (nvidia-tesla-t4-vws)
 - **Game Resolution**: 1800x1200 Windowed Borderless (Surface Go; a smidge above 1080p)
-- **Game Config**: Field of View set to 90, Film Grain Off, Chromatic Aberration Off (all personal preference, also makes parsec's video encode easier).  RTX and DLSS as per charts, all other performance and graphics settings set to absolute maximum (incl. RTX sub-settings).
+- **Game Config**
+-- Field of View set to 90, Film Grain Off, Chromatic Aberration Off (all personal preference, also makes parsec's video encode easier)
+-- RTX and DLSS as per charts
+-- All other performance and graphics settings set to absolute maximum (incl. RTX sub-settings).
 
 ## Benchmark Run
 - Middle of 3 runs for each config was chosen, no aggregation. 
