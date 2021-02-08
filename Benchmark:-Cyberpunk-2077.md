@@ -4,7 +4,7 @@
 - **Instance**: 12vCPU 32GB RAM (n1-custom-12-32768)
 - **GPU**: NVIDIA Tesla T4 Virtual Workstation (nvidia-tesla-t4-vws)
 - **Game Resolution**: 1800x1200 Windowed Borderless (Surface Go; a smidge above 1080p)
-- **Game Config**: FoV 90, Film Grain Off, Chromatic Aberration Off (personal preferences).  RTX and DLSS as per charts, all other performance and graphics settings set to absolute maximum (incl. RTX sub-settings).
+- **Game Config**: Field of View set to 90, Film Grain Off, Chromatic Aberration Off (all personal preference, also makes parsec's video encode easier).  RTX and DLSS as per charts, all other performance and graphics settings set to absolute maximum (incl. RTX sub-settings).
 
 ## Benchmark Run
 - Middle of 3 runs for each config was chosen, no aggregation. 
@@ -30,5 +30,5 @@ encoder_max_qp = 22
 ![Cyberpunk2077_ComparisonChartExport_fps](https://user-images.githubusercontent.com/24873663/107173601-e1ca8180-6a13-11eb-988f-c577ad4deee9.png)
 
 ## Anecdotal Notes
-Prior testing with 8vCPU showed that CPU may have been a bottleneck, also causing excess pop-in and texture issues.
-Capping to 60fps to match Parsec probably isn't such a bad idea and may give GPU a bit of extra time to optimise DLSS (speculative)
+- Prior testing with 8vCPU showed that CPU may have been a bottleneck, also causing excess pop-in and texture issues.
+- Capping to 60fps to match Parsec probably isn't such a bad idea and may give GPU a bit of extra time to optimise DLSS (speculative)
