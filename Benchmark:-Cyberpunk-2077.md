@@ -25,8 +25,8 @@ encoder_max_qp = 22
 ![choomba](https://user-images.githubusercontent.com/24873663/107174492-18a19700-6a16-11eb-9a0e-91327c6dce75.jpg)
 
 ## Benchmark Results 
-- **RTX Off, DLSS Quality**: 56fps average with 74% delivered above 60fps which makes for preem gameplay over Parsec.
-- **RTX On, DLSS Performance**: 39fps average with 93% delivered above 45fps which is bearable if you're used to console gaming.
+- **RTX Off, DLSS Quality**: 56fps average which makes for preem gameplay over Parsec.
+- **RTX On, DLSS Performance**: 39fps average which is bearable if you're used to console gaming.
 
 Across all tests, GPU usage sat at a constant 98% while CPU average was 55% peaking at 70%.  Both CPU and GPU usage drop to ~20% in the pause menu.
 
