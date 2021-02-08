@@ -7,7 +7,17 @@
 - **Game Config**: FoV 90, Film Grain Off, Chromatic Aberration Off (personal preferences).  RTX and DLSS as per charts, all other performance and graphics settings set to absolute maximum (incl. RTX sub-settings).
 
 ## Benchmark Run
-Middle of 3 for each config was chosen, no aggregation. All loads from the same save point, starting capture at the "Prologue" message, walking up the stairs to start the interaction with Kirk, and ending with Big Joe placing his gun on the table. Fresh restart after config changes.  Capture taken using CapFrameX on the cloud host, Parsec running with all default config for h264 @ 50mbps.
+- Middle of 3 runs for each config was chosen, no aggregation. 
+- All loads from the same save point, starting capture at the "Prologue" message and ending with Big Joe placing his gun on the table (screenshot) 
+- Fresh restart after config changes.  
+- Benchmark taken using CapFrameX on the cloud host (hence 60+ fps results)
+- Cloud host controlled via Parsec running h264 @ 60fps with the following custom config:
+````
+encoder_bitrate = 50
+encoder_min_bitrate = 50
+encoder_vbv_max = 3000
+encoder_max_qp = 22
+````
 
 ![choomba](https://user-images.githubusercontent.com/24873663/107174492-18a19700-6a16-11eb-9a0e-91327c6dce75.jpg)
 
@@ -21,3 +31,4 @@ Middle of 3 for each config was chosen, no aggregation. All loads from the same 
 
 ## Anecdotal Notes
 Prior testing with 8vCPU showed that CPU may have been a bottleneck, also causing excess pop-in and texture issues.
+Capping to 60fps to match Parsec probably isn't such a bad idea and may give GPU a bit of extra time to optimise DLSS (speculative)
