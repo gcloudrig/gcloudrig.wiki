@@ -25,9 +25,10 @@ encoder_max_qp = 22
 ![choomba](https://user-images.githubusercontent.com/24873663/107174492-18a19700-6a16-11eb-9a0e-91327c6dce75.jpg)
 
 ## Benchmark Results 
-- **All tests**: GPU usage sat at a constant 98% while CPU average was 55% peaking at 70%.
 - **RTX Off, DLSS Quality**: 56fps average with 74% delivered above 60fps which makes for preem gameplay over Parsec.
 - **RTX On, DLSS Performance**: 39fps average with 93% delivered above 45fps which is bearable if you're used to console gaming.
+
+Across all tests, GPU usage sat at a constant 98% while CPU average was 55% peaking at 70%.  (Both drop to ~20% in the pause menu)
 
 ![Cyberpunk2077_ComparisonChartExport_fps](https://user-images.githubusercontent.com/24873663/107173826-76cd7a80-6a14-11eb-8dd7-b99ec21baff4.png)
 ![Cyberpunk2077_ComparisonChartExport_fps](https://user-images.githubusercontent.com/24873663/107173601-e1ca8180-6a13-11eb-988f-c577ad4deee9.png)
